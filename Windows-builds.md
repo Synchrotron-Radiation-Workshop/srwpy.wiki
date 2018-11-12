@@ -7,4 +7,5 @@
 - Possible future solution: https://github.com/conda/conda-build/wiki/Windows-Compilers
 
 ## Compile SRWLIB:
-- 
+- `cd C:\Users\IEUser\src\SRW\cpp\vc\`
+- `> msbuild SRWLIB.vcxproj -m:4 -property:Configuration="Release";Platform="x64"`
