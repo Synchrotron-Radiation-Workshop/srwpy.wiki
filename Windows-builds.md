@@ -6,6 +6,6 @@
 - MSBuild CLI: https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=15
 - Possible future solution: https://github.com/conda/conda-build/wiki/Windows-Compilers
 
-## Compile SRWLIB:
+### Compile SRWLIB:
 - `cd C:\Users\IEUser\src\SRW\cpp\vc\`
 - `> msbuild SRWLIB.vcxproj -m:4 -property:Configuration="Release";Platform="x64"`
